@@ -1,9 +1,9 @@
 cask "attune" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.11.2"
-  sha256 arm: "698633765c344d4fe0567f31d7215c36c7a0079cf8dc21d7b7d3725d54782812",
-         intel: "566013a9ffdd4cadd45fd448c943e9964a93b91fa8796672ab5a3cc2105ee6b0"
+  version "0.11.5"
+  sha256 arm: "bd5ab813fc007d112ca902385f90538f4564e1ea02c6e823aca3235c0b5d38ca",
+         intel: "7560e758956f2e2311c6ffcc1f55a553422dfd975158f03efe5d35b683e5ee1d"
 
   url "https://github.com/attune-system/attune/releases/download/v#{version}/attune_#{version}_darwin_#{arch}.tar.gz"
   name "Attune"
